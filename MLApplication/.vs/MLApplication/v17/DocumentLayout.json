@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jitendra.saw\\source\\repos\\MLApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA39FCC-1E0B-49F6-BE32-B9A7E9AABBE1}|MLApplication\\MLApplication.csproj|c:\\users\\jitendra.saw\\source\\repos\\mlapplication\\mlapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA39FCC-1E0B-49F6-BE32-B9A7E9AABBE1}|MLApplication\\MLApplication.csproj|solutionrelative:mlapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA39FCC-1E0B-49F6-BE32-B9A7E9AABBE1}|MLApplication\\MLApplication.csproj|c:\\users\\jitendra.saw\\source\\repos\\mlapplication\\mlapplication\\mlapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7FA39FCC-1E0B-49F6-BE32-B9A7E9AABBE1}|MLApplication\\MLApplication.csproj|solutionrelative:mlapplication\\mlapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MLApplication.csproj",
+              "DocumentMoniker": "C:\\Users\\jitendra.saw\\source\\repos\\MLApplication\\MLApplication\\MLApplication.csproj",
+              "RelativeDocumentMoniker": "MLApplication\\MLApplication.csproj",
+              "ToolTip": "C:\\Users\\jitendra.saw\\source\\repos\\MLApplication\\MLApplication\\MLApplication.csproj",
+              "RelativeToolTip": "MLApplication\\MLApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T16:36:42.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jitendra.saw\\source\\repos\\MLApplication\\MLApplication\\Program.cs",
+              "RelativeDocumentMoniker": "MLApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\jitendra.saw\\source\\repos\\MLApplication\\MLApplication\\Program.cs",
+              "RelativeToolTip": "MLApplication\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAADwv0UAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:24:23.022Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

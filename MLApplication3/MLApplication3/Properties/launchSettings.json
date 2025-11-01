@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MLApplication3": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
